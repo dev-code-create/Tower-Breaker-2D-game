@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://0ysokehemj6p"]
+
+[ext_resource type="Script" uid="uid://b31min3aq878i" path="res://scripts/MainMenu.gd" id="1_yqorp"]
+
+[node name="MainMenu" type="CanvasLayer" unique_id=255186243]
+script = ExtResource("1_yqorp")
+
+[node name="Background" type="ColorRect" parent="." unique_id=947419340]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.28349084, 0, 0.15741727, 1)
+
+[node name="TopBar" type="HBoxContainer" parent="." unique_id=1039016205]
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+
+[node name="HighScoreLabel" type="Label" parent="TopBar" unique_id=1194989124]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="TitleSection" type="VBoxContainer" parent="." unique_id=1281036409]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TitleLabel" type="Label" parent="TitleSection" unique_id=340801890]
+layout_mode = 2
+text = "TOWER BREAKER"
+
+[node name="SubtitleLabel" type="Label" parent="TitleSection" unique_id=1530611176]
+layout_mode = 2
+text = "HOW FAR CAN YOU CLIMB?"
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1016586690]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -50.5
+offset_right = 20.0
+offset_bottom = 50.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer" unique_id=1338326334]
+layout_mode = 2
+
+[node name="BtnPlay" type="Button" parent="CenterContainer/VBox" unique_id=1180426626]
+layout_mode = 2
+text = "▶"
+
+[node name="BtnSettings" type="Button" parent="CenterContainer/VBox" unique_id=424797282]
+layout_mode = 2
+text = "⚙"
+
+[node name="BtnQuit" type="Button" parent="CenterContainer/VBox" unique_id=1839402300]
+layout_mode = 2
+text = "✕"
+
+[node name="SettingsPanel" type="PanelContainer" parent="." unique_id=815829845]
+visible = false
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SettingsPanel" unique_id=1408645730]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SettingsPanel/VBoxContainer" unique_id=558108783]
+layout_mode = 2
+text = "SFX VOLUME"
+
+[node name="SFXSlider" type="HSlider" parent="SettingsPanel/VBoxContainer" unique_id=1075940207]
+layout_mode = 2
+value = 80.0
+
+[node name="Label2" type="Label" parent="SettingsPanel/VBoxContainer" unique_id=368407641]
+layout_mode = 2
+text = "MUSIC VOLUME"
+
+[node name="BGMSLIDER" type="HSlider" parent="SettingsPanel/VBoxContainer" unique_id=1598802264]
+layout_mode = 2
+value = 60.0
+
+[node name="BtnClose" type="Button" parent="SettingsPanel/VBoxContainer" unique_id=1281814527]
+layout_mode = 2
+text = "CLOSE"

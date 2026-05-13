@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://dt2lwxa6fxg3i"]
+
+[ext_resource type="Script" uid="uid://bt7ku6558juas" path="res://scripts/HUD.gd" id="1_kw0id"]
+
+[node name="HUD" type="CanvasLayer" unique_id=19347645]
+script = ExtResource("1_kw0id")
+
+[node name="TopBar" type="PanelContainer" parent="." unique_id=1064691692]
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="TopBar" unique_id=853018628]
+layout_mode = 2
+
+[node name="HPSection" type="VBoxContainer" parent="TopBar/HBoxContainer" unique_id=1985451365]
+layout_mode = 2
+
+[node name="HPLabel" type="Label" parent="TopBar/HBoxContainer/HPSection" unique_id=1792787043]
+layout_mode = 2
+text = "HP"
+
+[node name="HPBar" type="ProgressBar" parent="TopBar/HBoxContainer/HPSection" unique_id=769194455]
+layout_mode = 2
+value = 100.0
+
+[node name="StaminaSection" type="VBoxContainer" parent="TopBar/HBoxContainer" unique_id=406588114]
+layout_mode = 2
+
+[node name="StaminaLabel" type="Label" parent="TopBar/HBoxContainer/StaminaSection" unique_id=1015424160]
+layout_mode = 2
+text = "STAMINA"
+
+[node name="StaminaBar" type="ProgressBar" parent="TopBar/HBoxContainer/StaminaSection" unique_id=418472721]
+layout_mode = 2
+value = 100.0
+
+[node name="HIT!" type="Label" parent="TopBar" unique_id=676664577]
+layout_mode = 2
+
+[node name="-FLOOR 1 -" type="Label" parent="TopBar" unique_id=1229915351]
+layout_mode = 2
+
+[node name="BossSection" type="VBoxContainer" parent="TopBar" unique_id=1710090299]
+visible = false
+layout_mode = 2
+
+[node name="BossName" type="Label" parent="TopBar/BossSection" unique_id=1101154613]
+layout_mode = 2
+
+[node name="BossBar" type="ProgressBar" parent="TopBar/BossSection" unique_id=663550401]
+layout_mode = 2
+
+[node name="DamageOverlay" type="ColorRect" parent="." unique_id=129417293]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.003921569, 0, 0, 0)

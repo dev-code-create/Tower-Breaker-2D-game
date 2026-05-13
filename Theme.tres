@@ -1,0 +1,28 @@
+# Paste into a .tres StyleBox or apply via code in TouchButtons._ready()
+
+func _apply_button_style():
+    var style_normal  = StyleBoxFlat.new()
+    style_normal.bg_color         = Color(1, 1, 1, 0.12)
+    style_normal.border_width_top    = 2
+    style_normal.border_width_bottom = 2
+    style_normal.border_width_left   = 2
+    style_normal.border_width_right  = 2
+    style_normal.border_color     = Color(1, 1, 1, 0.35)
+    style_normal.corner_radius_top_left     = 16
+    style_normal.corner_radius_top_right    = 16
+    style_normal.corner_radius_bottom_left  = 16
+    style_normal.corner_radius_bottom_right = 16
+
+    var style_pressed = StyleBoxFlat.new()
+    style_pressed.bg_color = Color(1, 1, 1, 0.30)
+    style_pressed.border_color = Color(1, 0.85, 0.0, 0.9)
+    style_pressed.corner_radius_top_left     = 16
+    style_pressed.corner_radius_top_right    = 16
+    style_pressed.corner_radius_bottom_left  = 16
+    style_pressed.corner_radius_bottom_right = 16
+
+    for btn in [btn_left, btn_right, btn_jump, btn_attack, btn_block]:
+        btn.add_theme_stylebox_override("normal",  style_normal)
+        btn.add_theme_stylebox_override("pressed", style_pressed)
+        btn.add_theme_color_override("font_color", Color(1, 1, 1, 0.85))
+        btn.add_theme_font_size_override("font_size", 28)

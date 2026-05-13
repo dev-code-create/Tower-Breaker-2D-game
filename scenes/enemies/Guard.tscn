@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://dq2g0dh80qlfy"]
+
+[ext_resource type="Script" uid="uid://compxsg0npk3p" path="res://scripts/enemies/Enemy.gd" id="1_y2c4k"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hpe7p"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_k7o7a"]
+radius = 200.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8axbs"]
+radius = 60.0
+
+[node name="Guard" type="CharacterBody2D" unique_id=189038140]
+script = ExtResource("1_y2c4k")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2936717]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1004228090]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1699191549]
+shape = SubResource("CapsuleShape2D_hpe7p")
+
+[node name="DetectionArea" type="Area2D" parent="." unique_id=2402096]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=1416476145]
+position = Vector2(-1, 0)
+shape = SubResource("CircleShape2D_k7o7a")
+
+[node name="AttackArea" type="Area2D" parent="." unique_id=2127813252]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea" unique_id=1875999639]
+shape = SubResource("CircleShape2D_8axbs")
+
+[node name="WallRay" type="RayCast2D" parent="." unique_id=1236801456]
+target_position = Vector2(40, 0)
+
+[node name="EdgeRay" type="RayCast2D" parent="." unique_id=884282900]
+target_position = Vector2(0, 40)

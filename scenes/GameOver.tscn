@@ -1,0 +1,15 @@
+GameOver (CanvasLayer)
+├── BGOverlay (ColorRect)             → fullscreen, color: (0,0,0,0)
+│
+└── Panel (PanelContainer)            → anchors: center, custom min size: 400x480
+    └── VBox (VBoxContainer)          → separation: 16, padding: 32
+        ├── TitleLabel  (Label)       → text: "YOU FELL"  align: center
+        ├── Divider     (HSeparator)
+        ├── ScoreLabel  (Label)       → text: "SCORE   0"
+        ├── FloorLabel  (Label)       → text: "FLOOR   0"
+        ├── KillsLabel  (Label)       → text: "KILLS   0"
+        ├── Divider2    (HSeparator)
+        ├── HighScoreLabel (Label)    → text: "BEST    0"
+        └── Buttons (HBoxContainer)   → alignment: center
+            ├── BtnRetry (Button)     → text: "↺  RETRY"
+            └── BtnMenu  (Button)     → text: "⌂  MENU"

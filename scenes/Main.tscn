@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://co50v2efb7myc"]
+
+[ext_resource type="Script" uid="uid://vr2xdn8f5fis" path="res://scripts/FloorManager.gd" id="1_rarhs"]
+[ext_resource type="PackedScene" uid="uid://vgb88slfttvh" path="res://scenes/Player.tscn" id="2_vcsgt"]
+[ext_resource type="PackedScene" uid="uid://dt2lwxa6fxg3i" path="res://scenes/ui/HUD.tscn" id="3_c01mt"]
+[ext_resource type="PackedScene" uid="uid://bvpnuxaglkruv" path="res://scenes/TouchButton.tscn" id="4_nxtc6"]
+
+[node name="Main" type="Node2D" unique_id=1470013212 groups=["player"]]
+script = ExtResource("1_rarhs")
+
+[node name="FloorContainer" type="Node2D" parent="." unique_id=1515699783]
+
+[node name="Player" parent="." unique_id=1900558760 instance=ExtResource("2_vcsgt")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1156131649]
+
+[node name="Hud" parent="." unique_id=1262808725 instance=ExtResource("3_c01mt")]
+
+[node name="TouchButton" parent="." unique_id=1258317881 instance=ExtResource("4_nxtc6")]

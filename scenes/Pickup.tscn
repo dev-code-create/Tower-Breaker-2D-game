@@ -1,0 +1,5 @@
+Pickup (Area2D)
+├── Sprite2D             → texture: your pickup sprite
+├── CollisionShape2D     → CircleShape2D radius: 16
+├── AnimationPlayer
+└── Label                → shows pickup type icon above it

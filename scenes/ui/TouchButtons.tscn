@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://cdm5vn4m6loxb"]
+
+[ext_resource type="Script" uid="uid://dv8xf0s2q4mmi" path="res://scripts/TouchButtons.gd" id="1_hr6rx"]
+
+[node name="TouchButtons" type="CanvasLayer" unique_id=445581866]
+layer = 10
+script = ExtResource("1_hr6rx")
+
+[node name="LeftSide" type="Control" parent="." unique_id=267927627]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -65.0
+offset_top = 1.0
+offset_right = 58.0
+offset_bottom = 52.0
+
+[node name="BtnLeft" type="Button" parent="LeftSide" unique_id=1055086822]
+layout_mode = 0
+offset_left = -23.0
+offset_top = 15.0
+offset_right = 39.0
+offset_bottom = 78.0
+text = "◀"
+
+[node name="BtnRight" type="Button" parent="LeftSide" unique_id=1913821626]
+layout_mode = 0
+offset_left = 79.0
+offset_top = 14.0
+offset_right = 141.0
+offset_bottom = 77.0
+text = "▶"
+
+[node name="RightSide" type="Control" parent="." unique_id=801157509]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BtnJump" type="Button" parent="RightSide" unique_id=596709856]
+layout_mode = 0
+offset_left = 356.0
+offset_top = 16.0
+offset_right = 435.0
+offset_bottom = 87.0
+text = "↑"
+
+[node name="BtnAttack" type="Button" parent="RightSide" unique_id=31583290]
+layout_mode = 0
+offset_left = 214.0
+offset_top = 15.0
+offset_right = 291.0
+offset_bottom = 92.0
+text = "⚔"
+
+[node name="BtnBlock" type="Button" parent="RightSide" unique_id=1085181852]
+layout_mode = 0
+offset_left = 287.0
+offset_top = -95.0
+offset_right = 369.0
+offset_bottom = -15.0
+text = "🛡"
